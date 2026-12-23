@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Brasa</title>
+<meta name="claude:search" content="Juego de rol (RPG) por turnos en español. Controlas a una chispa que sube de nivel, mejora su equipo y evoluciona hasta volverse volcán mientras vence a criaturas de hielo y tres jefes. Los golpes y las esquivas se aciertan tocando a tiempo una barra. Paisaje nevado ilustrado que se va derritiendo; para celular y computadora.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@600;800&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body data-s="title">
+<main>
+  <section id="scene" aria-label="Escena del juego">
+    <canvas id="cv" aria-hidden="true"></canvas>
+    <div id="hud"></div>
+    <div id="fx" aria-hidden="true"></div>
+  </section>
+  <section id="ui"></section>
+</main>
+<p id="say" aria-live="polite"></p>
+<script src="datos.js"></script>
+<script src="dibujo.js"></script>
+<script src="juego.js"></script>
+</body>
+</html>
