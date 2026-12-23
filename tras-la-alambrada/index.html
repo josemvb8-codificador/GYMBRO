@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Tras la alambrada</title>
+<meta name="claude:search" content="Juego de sigilo y táctica en tiempo real en 3D con cámara isométrica, ambientado en la Segunda Guerra Mundial. El jugador dirige un comando de especialistas, esquiva conos de visión, elimina guardias en silencio y sabotea objetivos en tres misiones: costa al atardecer, puente bajo la lluvia y fortaleza nevada. Del estilo de Commandos o Desperados.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#14170f">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&family=Stardos+Stencil:wght@700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="menu">
+<canvas id="c" aria-label="Campo de operaciones"></canvas>
+<div id="tags"></div><div id="box"></div>
+
+<div id="hud">
+  <div id="squad"></div>
+  <div id="top"><div id="alarm" role="status"></div></div>
+  <div id="right">
+    <div id="tools"></div>
+    <ul id="goals"></ul>
+  </div>
+  <canvas id="mini" width="220" height="170" aria-label="Minimapa"></canvas>
+  <div id="bar"></div>
+  <div id="hint" role="status"></div>
+  <div id="toasts" role="log"></div>
+</div>
+
+<section id="title" class="scr">
+  <div class="col">
+    <h1>Tras la alambrada</h1>
+    <p class="lead">Un puñado de especialistas, un ejército despierto y ninguna segunda oportunidad.</p>
+    <div id="missions"></div>
+    <div class="row" id="opts"></div>
+  </div>
+</section>
+<section id="brief" class="scr"></section>
+<section id="panel" class="scr"></section>
+<div id="load"><p>Desplegando el terreno…</p></div>
+<script>{const f=()=>{const l=document.getElementById("load");if(!l.classList.contains("off"))l.firstElementChild.textContent="No se pudo iniciar el juego. Hace falta un navegador con WebGL 2 activado."};addEventListener("error",f);addEventListener("unhandledrejection",f)}</script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
