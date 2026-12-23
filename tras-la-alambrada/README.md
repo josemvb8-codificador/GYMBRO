@@ -13,7 +13,9 @@ python3 -m http.server 8000
 | `js/missions.js` | Las tres misiones: mapa, enemigos, rutas y objetivos |
 | `js/game.js` | Reglas: órdenes, visión, ruido, alarma, IA enemiga, guardado |
 | `js/world.js` | Terreno, agua, vegetación, clima y luces |
-| `js/models.js`, `js/soldier.js`, `js/textures.js` | Edificios y vehículos, personajes animados, texturas |
+| `js/sculpt.js`, `js/sculpt-worker.js` | Escultor de personajes: cuerpo, cara, manos y uniforme como malla continua |
+| `js/soldier.js` | Esqueleto, cinemática inversa, marcha, carrera y poses |
+| `js/models.js`, `js/textures.js` | Edificios, vehículos, árboles y texturas |
 | `js/grid.js` | Rejilla, línea de visión y búsqueda de caminos |
 | `js/render.js`, `js/fx.js`, `js/audio.js` | Imagen final, partículas y sonido |
 | `js/main.js` | Cámara, controles e interfaz |
